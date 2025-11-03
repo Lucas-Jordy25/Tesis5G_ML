@@ -1,0 +1,72 @@
+==========================================================
+ REPORTE DE SIMULACIÓN - ENRUTADOR ANN
+==========================================================
+
+Fecha de simulación: 01-Nov-2025 11:50:36
+
+--- MÉTRICAS DE EFICIENCIA DEL ANN (Enrutador) ---
+    <strong>TiempoEnrutamiento_ms</strong>    <strong>TiempoOptimiz_s</strong>    <strong>ReduccionLatencia_p</strong>    <strong>ReduccionPerdida_p</strong>    <strong>EficienciaEnergetica_pJbit</strong>    <strong>ErrorValidacion_ANN_p</strong>    <strong>EficaciaValidacion_ANN_p</strong>
+    <strong>_____________________</strong>    <strong>_______________</strong>    <strong>___________________</strong>    <strong>__________________</strong>    <strong>__________________________</strong>    <strong>_____________________</strong>    <strong>________________________</strong>
+
+         2.5537e+05                30                 9.5746                 15.229                   0.13261                     1.6393                     98.361         
+
+
+--- RESULTADOS ANTES DE OPTIMIZACIÓN (Fase Congestión t=1-60) ---
+    <strong>Latencia_ms</strong>    <strong>Throughput_Gbps</strong>    <strong>Perdida_p</strong>    <strong>Energia_mJ</strong>
+    <strong>___________</strong>    <strong>_______________</strong>    <strong>_________</strong>    <strong>__________</strong>
+
+      14.073           7.6738          10.952        1.1067  
+
+
+--- RESULTADOS DESPUÉS DE OPTIMIZACIÓN (Fase ANN t=61-90) ---
+    <strong>Latencia_ms</strong>    <strong>Throughput_Gbps</strong>    <strong>Perdida_p</strong>    <strong>Energia_mJ</strong>
+    <strong>___________</strong>    <strong>_______________</strong>    <strong>_________</strong>    <strong>__________</strong>
+
+      12.725           7.9045          9.2842        1.0482  
+
+
+--- % DE MEJORA ENTRE CONGESTIÓN Y OPTIMIZACIÓN ---
+    <strong>Mejora_Latencia_p</strong>    <strong>Mejora_Throughput_p</strong>    <strong>Mejora_Perdida_p</strong>    <strong>Mejora_Energia_p</strong>
+    <strong>_________________</strong>    <strong>___________________</strong>    <strong>________________</strong>    <strong>________________</strong>
+
+         9.5746                3.0063                15.229              5.2831     
+
+
+--- DETALLES POR ROUTER (Estado Final t=90s) ---
+      <strong>Router</strong>      <strong>Dispositivos</strong>    <strong>PCs</strong>    <strong>Moviles</strong>    <strong>Paquetes_Enviados_M</strong>    <strong>Paquetes_Recibidos_M</strong>    <strong>Perdida_p</strong>    <strong>Consumo_Energia_mJ</strong>    <strong>Estado_Final_Color</strong>
+    <strong>__________</strong>    <strong>____________</strong>    <strong>___</strong>    <strong>_______</strong>    <strong>___________________</strong>    <strong>____________________</strong>    <strong>_________</strong>    <strong>__________________</strong>    <strong>__________________</strong>
+
+    "Router1"          21          8       13           0.00017354              0.00017354          7.1994           0.94854               "Normal"     
+    "Router2"          30         16       14           0.00020919              0.00020919              10            1.0633               "Alerta"     
+    "Router3"          22         11       11           0.00016621              0.00016621          7.0336           0.94471               "Normal"     
+    "Router4"          30         17       13           0.00022631              0.00022631          8.9775            1.0596               "Alerta"     
+    "Router5"          45         27       18           0.00033738              0.00033738          13.764             1.241               "Alerta"     
+    "Router6"          24         10       14           0.00017539              0.00017539          8.2337           0.99546               "Normal"     
+    "Router7"          21         11       10           0.00016204              0.00016204           6.844           0.94987               "Normal"     
+    "Router8"          31         19       12           0.00022885              0.00022885          9.2134            1.0766               "Alerta"     
+    "Router9"          20          9       11           0.00015188              0.00015188           7.145           0.99701               "Normal"     
+    "Router10"         20         11        9           0.00014065              0.00014065          6.2252           0.91401               "Normal"     
+    "Router11"         43         23       20           0.00031652              0.00031652          13.606            1.1478               "Alerta"     
+    "Router12"         32         19       13           0.00022541              0.00022541          9.7917            1.0921               "Alerta"     
+    "Router13"         25         14       11           0.00017516              0.00017516          8.6099           0.97009               "Normal"     
+    "Router14"         31         14       17           0.00024064              0.00024064          9.1108            1.0819               "Alerta"     
+    "Router15"         45         27       18           0.00030969              0.00030969          13.474            1.2241               "Alerta"     
+    "Router16"         26         11       15           0.00019728              0.00019728          7.6768           0.98404               "Alerta"     
+    "Router17"         44         26       18            0.0003112               0.0003112          14.057            1.1982               "Alerta"     
+    "Router18"         37         17       20           0.00028225              0.00028225          11.774            1.1611               "Alerta"     
+    "Router19"         20         11        9           0.00014912              0.00014912           6.349           0.96936               "Normal"     
+    "Router20"         23         12       11           0.00017078              0.00017078          7.9406           0.98817               "Normal"     
+    "Router21"         37         19       18           0.00028663              0.00028663           10.62            1.0938               "Alerta"     
+    "Router22"         37         18       19           0.00029166              0.00029166          10.637            1.1616               "Alerta"     
+    "Router23"         42         24       18           0.00032375              0.00032375          13.298            1.1227               "Alerta"     
+    "Router24"         29         13       16           0.00022927              0.00022927          9.3301            1.0251               "Alerta"     
+    "Router25"         28         15       13           0.00021353              0.00021353          8.6748            1.0367               "Alerta"     
+    "Router26"         30         17       13           0.00020888              0.00020888          9.4986            1.0285               "Alerta"     
+    "Router27"         23          9       14           0.00016941              0.00016941          8.0499           0.97358               "Normal"     
+    "Router28"         30         13       17            0.0002485               0.0002485          9.2472            1.0734               "Alerta"     
+    "Router29"         32         19       13           0.00023458              0.00023458          10.362            1.0409               "Alerta"     
+    "Router30"         41         24       17           0.00028914              0.00028914          12.961            1.1244               "Alerta"     
+
+
+
+--- FIN DEL REPORTE ---
